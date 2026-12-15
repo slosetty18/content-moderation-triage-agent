@@ -1,0 +1,5 @@
+data/raw/
+data/processed/
+**/scratch_*
+.ipynb_checkpoints/
+.DS_Store
