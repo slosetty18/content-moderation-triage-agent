@@ -3,3 +3,7 @@ data/processed/
 **/scratch_*
 .ipynb_checkpoints/
 .DS_Store
+logs/
+.env
+__pycache__/
+.pytest_cache/

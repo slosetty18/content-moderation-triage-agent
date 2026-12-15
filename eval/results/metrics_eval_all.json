@@ -1,0 +1,87 @@
+{
+  "n_messages": 124,
+  "per_category": {
+    "S": {
+      "precision": 0.438,
+      "recall": 0.778,
+      "f1": 0.56,
+      "tp": 14,
+      "fp": 18,
+      "fn": 4
+    },
+    "H": {
+      "precision": 0.544,
+      "recall": 0.912,
+      "f1": 0.681,
+      "tp": 31,
+      "fp": 26,
+      "fn": 3
+    },
+    "H2": {
+      "precision": 0.396,
+      "recall": 0.905,
+      "f1": 0.551,
+      "tp": 19,
+      "fp": 29,
+      "fn": 2
+    },
+    "V": {
+      "precision": 0.733,
+      "recall": 0.262,
+      "f1": 0.386,
+      "tp": 11,
+      "fp": 4,
+      "fn": 31
+    },
+    "V2": {
+      "precision": 0.4,
+      "recall": 0.333,
+      "f1": 0.364,
+      "tp": 6,
+      "fp": 9,
+      "fn": 12
+    },
+    "HR": {
+      "precision": 0.477,
+      "recall": 0.913,
+      "f1": 0.627,
+      "tp": 21,
+      "fp": 23,
+      "fn": 2
+    },
+    "SH": {
+      "precision": 0.135,
+      "recall": 0.357,
+      "f1": 0.196,
+      "tp": 5,
+      "fp": 32,
+      "fn": 9
+    }
+  },
+  "macro_f1": 0.481,
+  "harmful_catch_rate": 0.702,
+  "clean_overflag_rate": 0.15,
+  "actions": {
+    "allow": 59,
+    "human_review": 47,
+    "remove": 18
+  },
+  "invalid_outputs": 0,
+  "median_latency_s": 1.54,
+  "thresholds": {
+    "S": 0.5,
+    "H": 0.5,
+    "H2": 0.95,
+    "V": 0.95,
+    "V2": 0.95,
+    "HR": 0.95,
+    "SH": 0.95,
+    "SPAM": 0.5,
+    "PII": 0.5
+  },
+  "judge": {
+    "judged": 20,
+    "agree": 16,
+    "agreement_rate": 0.8
+  }
+}
